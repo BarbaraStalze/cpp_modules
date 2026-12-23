@@ -4,7 +4,6 @@ CXX = c++
 CXXFLAGS = -Wall -Werror -Wextra -std=c++98 -pedantic-errors
 CPPFILES = megaphone.cpp
 OFILES = $(CPPFILES:.cpp=.o)
-DFILES = $(CPPFILES:.cpp=.d)
 REMOVE = rm -f
 
 %.o: %.cpp
@@ -20,7 +19,6 @@ fclean: clean
 
 clean:
 	$(REMOVE) $(OFILES)
-	$(REMOVE) $(DFILES)
 
 re:
 	$(MAKE) fclean
